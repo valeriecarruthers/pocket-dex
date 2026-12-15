@@ -1,12 +1,12 @@
 {
   "sourceRepo": "PokeAPI/api-data",
-  "sourceRef": "2cda0b56a3a8ad2529d8aac73528225f96d2c848",
-  "generatedAt": "2026-08-17T14:34:56.758Z",
+  "sourceRef": "b8b5ba7f990ced20bdffdb902685a9ea69df1931",
+  "generatedAt": "2026-12-15T11:18:01.881Z",
   "counts": {
     "species": 1025,
     "varieties": 1351,
-    "evolutionChains": 541,
-    "abilities": 373,
+    "evolutionChains": 540,
+    "abilities": 375,
     "games": 32
   }
 }
